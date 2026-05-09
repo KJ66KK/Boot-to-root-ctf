@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Platform 9 ¾ | Ministry of Magic Transport</title>
+    <style>
+        body {
+            background-color: #0f0a05;
+            color: #c5a059;
+            font-family: 'Garamond', serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+        .container {
+            width: 80%;
+            margin: 50px auto;
+            border: 2px solid #3e2f1b;
+            padding: 40px;
+            background: rgba(20, 15, 10, 0.9);
+            box-shadow: 0 0 50px #000;
+        }
+        header {
+            text-align: center;
+            border-bottom: 3px double #740001;
+            margin-bottom: 30px;
+        }
+        h1 { font-size: 3rem; text-transform: uppercase; letter-spacing: 10px; margin: 10px; }
+        .notice-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .notice-box {
+            border: 1px solid #4a3c28;
+            padding: 15px;
+            background: #1a140e;
+        }
+        .notice-box h3 { color: #ae0001; margin-top: 0; }
+        .timetable {
+            width: 100%;
+            margin-top: 30px;
+            border-collapse: collapse;
+        }
+        .timetable th, .timetable td {
+            padding: 12px;
+            border: 1px solid #332818;
+            text-align: left;
+        }
+        .timetable th { background: #2a1f14; color: #d4af37; }
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.8rem;
+            color: #554433;
+        }
+        .magic-seal {
+            display: block;
+            margin: 20px auto;
+            width: 80px;
+            opacity: 0.6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Platform 9 ¾</h1>
+        <p>Official Access Portal | King's Cross Station, London</p>
+    </header>
+
+    <div class="notice-section">
+        <div class="notice-box">
+            <h3>Muggle Advisory</h3>
+            <p>Please ensure all owls are kept within their travel crates. Incidents involving the Muggle authorities must be reported to the Accidental Magic Reversal Squad immediately.</p>
+        </div>
+        <div class="notice-box">
+            <h3>Floo Network Alert</h3>
+            <p>The Floo Network is currently undergoing maintenance. Please use the barrier entrance for the 11:00 departure. Tap the third brick from the left.</p>
+        </div>
+    </div>
+
+    <table class="timetable">
+        <thead>
+            <tr>
+                <th>Service</th>
+                <th>Departure</th>
+                <th>Destination</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Hogwarts Express</td>
+                <td>11:00</td>
+                <td>Hogsmeade</td>
+                <td><span style="color: #44ff44;">Departing</span></td>
+            </tr>
+            <tr>
+                <td>Ministry Shuttle</td>
+                <td>11:45</td>
+                <td>Whitehall</td>
+                <td>Scheduled</td>
+            </tr>
+        </tbody>
+    </table>
+	<!-- What is this doing here? I thought I told Hagrid to clean this up TmV4dCBzdG9wIC9ob2d3YXJ0cyBnb29kIGx1Y2sgd2l6YXJkcyE= -->                
+    <footer>
+        <p>Department of Magical Transportation &copy; 1997-2026</p>
+        <p>Strictly No Spells Beyond This Point</p>
+    </footer>
+</div>
+
+</body>
+</html>
